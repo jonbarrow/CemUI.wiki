@@ -163,7 +163,7 @@ ipcRenderer.send('ask_for_emulator_list');
 ```
 
 # `init_complete`
-## Initialization complete. See [Game Objects](www.google.com) for information on game object structure
+## Initialization complete. See [Game Objects](https://github.com/RedDuckss/CemUI/wiki/Game-Objects) for information on game object structure
 > Sent from: *ipcMain*
 
 > Type: Object
