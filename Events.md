@@ -237,7 +237,7 @@ ipcRenderer.on('controller_button_press', (event, data) => {
 ```
 
 # `emulator_list`
-## Sends a list of all stored Cemu instances. See [Cemu Instances](www.google.com) for information on instance structure
+## Sends a list of all stored Cemu instances. See [Cemu Instances](https://github.com/RedDuckss/CemUI/wiki/Cemu-Instances) for information on instance structure
 > Sent from: *ipcMain*
 
 > Type: Array
