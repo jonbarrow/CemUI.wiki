@@ -27,3 +27,17 @@ In this code the `'data'` is the data being sent to the code handling the themes
 you can receive an event with this code:
 ```window.ipcRenderer.on('event_name',function (event, data) {})```
 In that code data is the data you are receiving from this event.
+
+The most important ipc events are `init`, `init_complete` and `theme_finished_loading`
+The first one, `init`. is to tell CemUI when to send the game information.
+`init_complete` will then send the game information to you. when you parsed all of your games into the html page you then send `theme_finished_loading` to remove the loading screen. A quick example and documentation of the init_complete data:
+```window.ipcRenderer.on('init_complete', function (ev, data) {
+    let games = data.library;
+    for (var i=0,length = games.length ;i<length;i++) {
+        console.log(games[i].boxart); //boxart url
+        console.log(games[i].title_id); //game id
+        console.log(games[i].name); //game name
+        console.log(games[i].description); //game description
+        console.log(games[i].screenshots[]); //array of screenshots
+    }
+})```
