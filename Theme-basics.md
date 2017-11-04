@@ -41,3 +41,4 @@ The first one, `init`. is to tell CemUI when to send the game information.
         console.log(games[i].screenshots[]); //array of screenshots
     }
 })```
+see [this](https://github.com/RedDuckss/CemUI/wiki/Game-Objects) for an advanced documentation of the game data.
